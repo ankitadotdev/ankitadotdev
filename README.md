@@ -1,25 +1,30 @@
-<a href="https://praveenksingh.vercel.app" target="_blank">
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Ankita%20Mishra&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Tech%20Enthusiast%20|%20UI/UX%20Designer&descSize=18&descAlignY=55" />
-</div>
-
-
-<h1 align="center">Hi 👋, I'm Ankita Mishra</h1>
-<h3 align="center">A Bachelor's Student of Computer Applications</h3>
-
-
-🚀 **About Me** 
-
-I'm a passionate web developer helping businesses and startups craft fast, scalable, and modern digital products. From clean frontend interfaces to solid backend systems — I build end-to-end solutions that work, perform, and scale.
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding gif"/>
+  <img src="assets/hero.svg" width="100%" alt="Ankita Mishra. BCA student / web developer / UI/UX designer.">
 </p>
 
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Turning ideas into interactive digital experiences. Learning by actually doing things. Building with React and TypeScript. I&#x27;m a BCA student at SRMU Lucknow. I enjoy learning by actually doing things, and turning ideas into interactive digital experiences. Right now: building interactive web apps with React and TypeScript.">
+</p>
 
-<!-- Enhanced Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer&fontSize=20&fontColor=fff&animation=twinkling" alt="footer"/>
-  
-### <img src="https://user-images.githubusercontent.com/74038190/212284126-bf2697b6-5311-4bc0-aa88-a6e0c8855a8d.gif" width="25"> Thanks for visiting!  <img src="https://user-images.githubusercontent.com/74038190/212284126-bf2697b6-5311-4bc0-aa88-a6e0c8855a8d.gif" width="25">
-  
-  </div>
+<p align="center">
+  <a href="https://www.ankitamishra.xyz/"><img src="assets/link-1.svg" width="48%" alt="Website ankitamishra.xyz"></a>
+  <a href="https://linkedin.com/in/ankitadotdev"><img src="assets/link-2.svg" width="48%" alt="LinkedIn in/ankitadotdev"></a>
+</p>
+
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ankitadotdev/pranita-cafe"><img src="assets/project-1.svg" width="49%" alt="pranita-cafe: A brunch cafe showcase with table reservations."></a>
+  <a href="https://github.com/ankitadotdev/rubiks-solver"><img src="assets/project-2.svg" width="49%" alt="rubiks-solver: Scan, simulate and solve a Rubik&#x27;s Cube in 3D."></a>
+  <a href="https://github.com/ankitadotdev/portfolio"><img src="assets/project-3.svg" width="49%" alt="portfolio: The source code for my portfolio website."></a>
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="ankitadotdev's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of ankitadotdev's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

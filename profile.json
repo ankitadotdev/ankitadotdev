@@ -1,0 +1,21 @@
+{
+  "username": "ankitadotdev",
+  "name": "Ankita Mishra",
+  "accent": "#d7ff3c",
+  "roles": ["BCA student", "web developer", "UI/UX designer"],
+  "chips": ["@ankitadotdev", "React + TypeScript"],
+  "headlines": ["Turning ideas into interactive digital experiences.", "Learning by actually doing things.", "Building with React and TypeScript."],
+  "about": "I'm a BCA student at SRMU Lucknow. I enjoy learning by actually doing things, and turning ideas into interactive digital experiences.",
+  "now": "building interactive web apps with React and TypeScript.",
+  "links": [
+    {"kind": "website", "label": "Website", "handle": "ankitamishra.xyz", "url": "https://www.ankitamishra.xyz/"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/ankitadotdev", "url": "https://linkedin.com/in/ankitadotdev"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "pranita-cafe", "description": "A brunch cafe showcase with table reservations.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "rubiks-solver", "description": "Scan, simulate and solve a Rubik's Cube in 3D.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "portfolio", "description": "The source code for my portfolio website.", "language": "TypeScript", "language_color": "#3178c6"}
+  ],
+  "tools": ["ts", "js", "react", "nextjs", "tailwind", "nodejs", "vite", "threejs", "git", "html", "css"]
+}
